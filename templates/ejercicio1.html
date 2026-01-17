@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Ejercicio 1</h1>
+
+<form method="post">
+    <label>Nota 1</label>
+    <input type="number" name="nota1" min="10" max="70" required>
+
+    <label>Nota 2</label>
+    <input type="number" name="nota2" min="10" max="70" required>
+
+    <label>Nota 3</label>
+    <input type="number" name="nota3" min="10" max="70" required>
+
+    <label>Asistencia (%)</label>
+    <input type="number" name="asistencia" min="0" max="100" required>
+
+    <button class="btn" type="submit">Enviar</button>
+    <a class="btn secondary" href="{{ url_for('index') }}">Volver</a>
+</form>
+{% endblock %}

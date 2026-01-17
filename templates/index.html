@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Menú Principal</h1>
+
+<a class="btn" href="{{ url_for('ejercicio1') }}">Ejercicio 1</a>
+<a class="btn" href="{{ url_for('ejercicio2') }}">Ejercicio 2</a>
+
+<hr>
+
+<h2>Historial</h2>
+<ul>
+    {% for h in historial %}
+        <li>{{ h }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

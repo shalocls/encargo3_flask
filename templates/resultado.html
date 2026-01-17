@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ titulo }}</h1>
+
+<ul>
+    {% for l in lineas %}
+        <li>{{ l }}</li>
+    {% endfor %}
+</ul>
+
+<a class="btn" href="{{ url_for('index') }}">Volver al menú</a>
+{% endblock %}
